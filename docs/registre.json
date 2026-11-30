@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-23",
+  "genere_le": "2026-11-30",
   "projets": [
     {
       "id": "module-irrigation-otf",
@@ -23,9 +23,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 1,
-      "commit_date": "2026-11-22",
-      "raison": "sans commit depuis 1 jours"
+      "jours": 0,
+      "commit_date": "2026-11-30",
+      "raison": "sans commit depuis 0 jours"
     }
   ]
 }
