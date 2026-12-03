@@ -1,5 +1,5 @@
 nom: Appli d'irrigation simplifiée pour une ferme
-objet: Appli simple pour une ferme : météo, pluie, besoin en eau, planning d'arrosage, minuteur avec alarme, bilan de saison
+objet: "Appli simple pour une ferme : météo, pluie, besoin en eau, planning d'arrosage, minuteur avec alarme, bilan de saison"
 personnes:
   - pseudo: François
     role: porteur du projet, testeur sur sa ferme
