@@ -1,0 +1,16 @@
+nom: Appli d'irrigation simplifiée pour une ferme
+objet: "Appli simple pour une ferme : météo, pluie, besoin en eau, planning d'arrosage, minuteur avec alarme, bilan de saison"
+personnes:
+  - pseudo: François
+    role: porteur du projet, testeur sur sa ferme
+depot: lechampdelaurore-boop/appli-irrigation-ferme
+etape: prototype
+avancement: "Code fini pour la météo, la pluie, le minuteur, le planning, les exports et le bilan de saison ; alertes météo en cours ; essais sur téléphone commencés."
+fonctions:
+  - besoin en eau
+  - pluie et météo
+  - planning d'arrosage
+  - minuteur d'arrosage avec alarme
+  - exports en tableur
+  - bilan de saison
+mis_a_jour: 2026-12-03
