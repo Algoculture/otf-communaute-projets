@@ -1,0 +1,18 @@
+nom: "Cumul : récolte et préparation des commandes"
+objet: "Liste de récolte partagée, répartition entre débouchés et préparation des commandes, installable sur téléphone."
+personnes:
+  - pseudo: François
+    role: porteur du projet, testeur sur sa ferme
+depot: lechampdelaurore-boop/liste-recolte
+etape: utilisable
+avancement: "En ligne et utilisé chaque semaine sur une ferme de maraîchage bio. Réglages des produits, comptage en unités et alerte du stock du magasin ajoutés. Pas encore essayé ailleurs."
+fonctions:
+  - liste de récolte
+  - répartition par débouché
+  - préparation des commandes
+  - stock du magasin
+  - quantités en colis, kilos ou unités
+  - réglage des produits et des caisses
+  - notification du stock du magasin
+  - fonctionnement hors ligne
+mis_a_jour: 2026-12-10
