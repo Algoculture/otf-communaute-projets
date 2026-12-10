@@ -21,11 +21,14 @@ _Mis à jour le 10/12/2026._
 | Projet | Personnes | Activité | Étape | Avancement | Fonctions |
 |---|---|---|---|---|---|
 | [Appli d'irrigation simplifiée pour une ferme](https://github.com/lechampdelaurore-boop/appli-irrigation-ferme) | François | 🟢 actif<br><sub>sans commit depuis 2 jours</sub> | prototype | Code fini pour la météo, la pluie, le minuteur, le planning, les exports et le bilan de saison ; alertes météo en cours ; essais sur téléphone commencés. | besoin en eau, pluie et météo, planning d'arrosage, minuteur d'arrosage avec alarme, exports en tableur, bilan de saison |
+| [Cumul : récolte et préparation des commandes](https://github.com/lechampdelaurore-boop/liste-recolte) | François | 🟢 actif<br><sub>sans commit depuis 1 jours</sub> | utilisable | En ligne et utilisé chaque semaine sur une ferme de maraîchage bio. Réglages des produits, comptage en unités et alerte du stock du magasin ajoutés. Pas encore essayé ailleurs. | liste de récolte, répartition par débouché, préparation des commandes, stock du magasin, quantités en colis, kilos ou unités, réglage des produits et des caisses, notification du stock du magasin, fonctionnement hors ligne |
+| [Farm tasks](https://github.com/lechampdelaurore-boop/aurore-task) | François | 🟢 actif<br><sub>sans commit depuis 10 jours</sub> | utilisable | En ligne et utilisé chaque semaine sur une ferme de maraîchage bio : listes partagées, impression, rappel du matin, chronomètre et historique des tâches. Pas encore essayé ailleurs. | liste de tâches, astreintes, rappel du matin, impression des listes, chronomètre et historique des tâches, fonctionnement hors ligne |
 | [Module d'irrigation pour Ouvre ta ferme](https://github.com/lechampdelaurore-boop/module-irrigation-otf-public) | François | 🟢 actif<br><sub>sans commit depuis 9 jours</sub> | utilisable | Besoin en eau, planning, réserve du sol et alertes gel en service ; gestion des pénuries d'eau en finition ; démo guidée ensuite. | besoin en eau, planning d'arrosage, réserve du sol, alertes gel, alertes cultures |
 
 ### Fonctions suivies par plusieurs projets
 
 - **besoin en eau** : Appli d'irrigation simplifiée pour une ferme, Module d'irrigation pour Ouvre ta ferme
+- **fonctionnement hors ligne** : Cumul : récolte et préparation des commandes, Farm tasks
 - **planning d'arrosage** : Appli d'irrigation simplifiée pour une ferme, Module d'irrigation pour Ouvre ta ferme
 <!-- REGISTRE:FIN -->
 

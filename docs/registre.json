@@ -29,6 +29,62 @@
       "raison": "sans commit depuis 2 jours"
     },
     {
+      "id": "cumul-recolte",
+      "nom": "Cumul : récolte et préparation des commandes",
+      "objet": "Liste de récolte partagée, répartition entre débouchés et préparation des commandes, installable sur téléphone.",
+      "personnes": [
+        "François"
+      ],
+      "depot": "lechampdelaurore-boop/liste-recolte",
+      "lien": null,
+      "etape": "utilisable",
+      "avancement": "En ligne et utilisé chaque semaine sur une ferme de maraîchage bio. Réglages des produits, comptage en unités et alerte du stock du magasin ajoutés. Pas encore essayé ailleurs.",
+      "fonctions": [
+        "liste de récolte",
+        "répartition par débouché",
+        "préparation des commandes",
+        "stock du magasin",
+        "quantités en colis, kilos ou unités",
+        "réglage des produits et des caisses",
+        "notification du stock du magasin",
+        "fonctionnement hors ligne"
+      ],
+      "mis_a_jour": "2026-12-10",
+      "a_relire": false,
+      "statut": "actif",
+      "declare": false,
+      "jours": 1,
+      "commit_date": "2026-12-09",
+      "raison": "sans commit depuis 1 jours"
+    },
+    {
+      "id": "farm-tasks",
+      "nom": "Farm tasks",
+      "objet": "Listes de tâches partagées pour l'équipe d'une ferme, avec encarts par jour, astreintes et rappel du matin.",
+      "personnes": [
+        "François"
+      ],
+      "depot": "lechampdelaurore-boop/aurore-task",
+      "lien": null,
+      "etape": "utilisable",
+      "avancement": "En ligne et utilisé chaque semaine sur une ferme de maraîchage bio : listes partagées, impression, rappel du matin, chronomètre et historique des tâches. Pas encore essayé ailleurs.",
+      "fonctions": [
+        "liste de tâches",
+        "astreintes",
+        "rappel du matin",
+        "impression des listes",
+        "chronomètre et historique des tâches",
+        "fonctionnement hors ligne"
+      ],
+      "mis_a_jour": "2026-12-10",
+      "a_relire": false,
+      "statut": "actif",
+      "declare": false,
+      "jours": 10,
+      "commit_date": "2026-11-30",
+      "raison": "sans commit depuis 10 jours"
+    },
+    {
       "id": "module-irrigation-otf",
       "nom": "Module d'irrigation pour Ouvre ta ferme",
       "objet": "Conseil et planification d'arrosage pour maraîchers, multi-fermes, branché sur Ouvre ta ferme",
