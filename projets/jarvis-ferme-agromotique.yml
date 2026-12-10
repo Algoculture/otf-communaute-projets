@@ -1,0 +1,30 @@
+# Suite de la demande « Nouvelle fiche » n°2 (Jarvis IA vocale et Agromotique).
+# Présentation détaillée : voir le lien ci-dessous (commentaire de l'issue n°2).
+nom: Jarvis ferme et Agromotique
+objet: Assistant vocal local relié à Ouvre ta ferme, et irrigation pilotée par capteurs et vannes via Home Assistant
+personnes:
+  - pseudo: iceter31
+    role: maraîcher et développeur
+depot: prive
+lien: https://github.com/Algoculture/otf-communaute-projets/issues/2
+etape: prototype
+avancement: "En service : saisie vocale OTF, carnet de récolte, plan de culture 2027 écrit via l'API, sondes et vanne via Home Assistant. En cours : pilotage des vannes, appli mobile."
+fonctions:
+  - assistant vocal
+  - IA locale
+  - saisie vocale dans Ouvre ta ferme
+  - carnet de récolte
+  - itinéraires techniques
+  - plan de culture
+  - temps de travail
+  - pilotage de vannes
+  - capteurs d'humidité du sol
+  - LoRaWAN
+  - Zigbee
+  - Home Assistant
+  - prévisions météo
+  - alertes gel
+  - alertes crue
+statut_force: ~
+statut_force_jusqua: ~
+mis_a_jour: 2026-12-09
