@@ -1,0 +1,16 @@
+nom: Farm tasks
+objet: "Listes de tâches partagées pour l'équipe d'une ferme, avec encarts par jour, astreintes et rappel du matin."
+personnes:
+  - pseudo: François
+    role: porteur du projet, testeur sur sa ferme
+depot: lechampdelaurore-boop/aurore-task
+etape: utilisable
+avancement: "En ligne et utilisé chaque semaine sur une ferme de maraîchage bio : listes partagées, impression, rappel du matin, chronomètre et historique des tâches. Pas encore essayé ailleurs."
+fonctions:
+  - liste de tâches
+  - astreintes
+  - rappel du matin
+  - impression des listes
+  - chronomètre et historique des tâches
+  - fonctionnement hors ligne
+mis_a_jour: 2026-12-10
