@@ -1,6 +1,33 @@
 {
-  "genere_le": "2026-12-07",
+  "genere_le": "2026-12-10",
   "projets": [
+    {
+      "id": "appli-irrigation-ferme",
+      "nom": "Appli d'irrigation simplifiée pour une ferme",
+      "objet": "Appli simple pour une ferme : météo, pluie, besoin en eau, planning d'arrosage, minuteur avec alarme, bilan de saison",
+      "personnes": [
+        "François"
+      ],
+      "depot": "lechampdelaurore-boop/appli-irrigation-ferme",
+      "lien": null,
+      "etape": "prototype",
+      "avancement": "Code fini pour la météo, la pluie, le minuteur, le planning, les exports et le bilan de saison ; alertes météo en cours ; essais sur téléphone commencés.",
+      "fonctions": [
+        "besoin en eau",
+        "pluie et météo",
+        "planning d'arrosage",
+        "minuteur d'arrosage avec alarme",
+        "exports en tableur",
+        "bilan de saison"
+      ],
+      "mis_a_jour": "2026-12-03",
+      "a_relire": false,
+      "statut": "actif",
+      "declare": false,
+      "jours": 2,
+      "commit_date": "2026-12-08",
+      "raison": "sans commit depuis 2 jours"
+    },
     {
       "id": "module-irrigation-otf",
       "nom": "Module d'irrigation pour Ouvre ta ferme",
@@ -23,9 +50,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 6,
+      "jours": 9,
       "commit_date": "2026-12-01",
-      "raison": "sans commit depuis 6 jours"
+      "raison": "sans commit depuis 9 jours"
     }
   ]
 }
