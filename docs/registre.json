@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10",
+  "genere_le": "2026-12-15",
   "projets": [
     {
       "id": "appli-irrigation-ferme",
@@ -24,9 +24,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 2,
+      "jours": 7,
       "commit_date": "2026-12-08",
-      "raison": "sans commit depuis 2 jours"
+      "raison": "sans commit depuis 7 jours"
     },
     {
       "id": "cumul-recolte",
@@ -53,9 +53,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 1,
-      "commit_date": "2026-12-09",
-      "raison": "sans commit depuis 1 jours"
+      "jours": 3,
+      "commit_date": "2026-12-12",
+      "raison": "sans commit depuis 3 jours"
     },
     {
       "id": "farm-tasks",
@@ -80,9 +80,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 10,
+      "jours": 15,
       "commit_date": "2026-11-30",
-      "raison": "sans commit depuis 10 jours"
+      "raison": "sans commit depuis 15 jours"
     },
     {
       "id": "module-irrigation-otf",
@@ -106,9 +106,9 @@
       "a_relire": false,
       "statut": "actif",
       "declare": false,
-      "jours": 9,
+      "jours": 14,
       "commit_date": "2026-12-01",
-      "raison": "sans commit depuis 9 jours"
+      "raison": "sans commit depuis 14 jours"
     }
   ]
 }
